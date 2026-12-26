@@ -1,6 +1,6 @@
 [package]
 name = "irodori-extension-firebird"
-version = "0.1.6"
+version = "0.1.7-alpha.1"
 publish = false
 edition = "2021"
 license = "0BSD"
@@ -24,7 +24,7 @@ name = "irodori_extension_firebird"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.6" }
+irodori-connector-abi = { git = "https://github.com/irodori-table/irodori-kit", tag = "v0.9.7-alpha.1" }
 firebird-wire = "0.1.6"
 serde_json = "1"
 
